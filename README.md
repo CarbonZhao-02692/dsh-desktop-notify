@@ -77,7 +77,9 @@ host 的门控只有一条：
 DSH 设置 → 通用 → **桌面通知**：
 
 - 显示当前上报页面数和焦点汇总状态（有前端聚焦 = 静默中 / 全部失焦 = 会通知）。
-- “自绘卡片”开关：切换 `enableCard`，立即生效并持久化到 `%DSH_HOME%\super-injector\dsh-desktop-notify-config.json`；关闭则只发 Windows toast，打开则只显示可点击卡片。
+- “自绘卡片”开关：切换 `enableCard`，立即生效；关闭则只发 Windows toast，打开则只显示可点击卡片。
+- “忽略子代理任务通知（默认开启）”开关：切换 `ignoreSubagent`；开启时子代理会话的决策/授权/中断/完成都不会发通知。
+- 两个开关都持久化到 `%DSH_HOME%\super-injector\dsh-desktop-notify-config.json`。
 - “发送测试通知”按钮：强制发一条通知，忽略焦点门控，用来验证当前模式、应用名、图标与点击行为。
 
 也可以直接调用 HTTP 接口：
